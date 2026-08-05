@@ -42,7 +42,7 @@ I'm a Security Product Manager at Microsoft, shaping the strategy, roadmap, and 
 ### 🧭 Product Management
 <p>
   <img alt="Roadmap" src="https://img.shields.io/badge/Roadmapping-1F6FEB?style=for-the-badge&logo=trello&logoColor=white" />
-  <img alt="Azure DevOps" src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white" />
+  <img alt="Azure DevOps" src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logoColor=white" />
   <img alt="Jira" src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" />
   <img alt="Figma" src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
   <img alt="Notion" src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" />
@@ -51,25 +51,25 @@ I'm a Security Product Manager at Microsoft, shaping the strategy, roadmap, and 
 
 ### 🔐 Security Domain Fluency
 <p>
-  <img alt="Microsoft Sentinel" src="https://img.shields.io/badge/Microsoft_Sentinel-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white" />
-  <img alt="Microsoft Defender" src="https://img.shields.io/badge/Microsoft_Defender-00A4EF?style=for-the-badge&logo=microsoft&logoColor=white" />
-  <img alt="Entra ID" src="https://img.shields.io/badge/Entra_ID-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" />
-  <img alt="Zero Trust" src="https://img.shields.io/badge/Zero_Trust-1F6FEB?style=for-the-badge&logo=shield&logoColor=white" />
-  <img alt="MITRE ATT&CK" src="https://img.shields.io/badge/MITRE_ATT%26CK-FF0000?style=for-the-badge&logo=mitre&logoColor=white" />
+  <img alt="Microsoft Sentinel" src="https://img.shields.io/badge/Microsoft_Sentinel-0078D4?style=for-the-badge&logoColor=white" />
+  <img alt="Microsoft Defender" src="https://img.shields.io/badge/Microsoft_Defender-00A4EF?style=for-the-badge&logoColor=white" />
+  <img alt="Entra ID" src="https://img.shields.io/badge/Entra_ID-0078D4?style=for-the-badge&logoColor=white" />
+  <img alt="Zero Trust" src="https://img.shields.io/badge/Zero_Trust-1F6FEB?style=for-the-badge&logoColor=white" />
+  <img alt="MITRE ATT&CK" src="https://img.shields.io/badge/MITRE_ATT%26CK-FF0000?style=for-the-badge&logoColor=white" />
 </p>
 
 ### ☁️ Cloud Platforms
 <p>
-  <img alt="Microsoft Azure" src="https://img.shields.io/badge/Microsoft_Azure-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white" />
-  <img alt="Amazon Web Services" src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
+  <img alt="Microsoft Azure" src="https://img.shields.io/badge/Microsoft_Azure-0089D6?style=for-the-badge&logoColor=white" />
+  <img alt="Amazon Web Services" src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logoColor=white" />
 </p>
 
 ### 📊 Data & Analytics
 <p>
-  <img alt="Power BI" src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-  <img alt="Kusto / KQL" src="https://img.shields.io/badge/Kusto_KQL-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" />
+  <img alt="Power BI" src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black" />
+  <img alt="Kusto / KQL" src="https://img.shields.io/badge/Kusto_KQL-0078D4?style=for-the-badge&logoColor=white" />
   <img alt="SQL" src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img alt="Excel" src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
+  <img alt="Excel" src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logoColor=white" />
 </p>
 
 ### 💻 Light Technical Toolkit
@@ -145,10 +145,10 @@ When I'm not driving roadmaps or talking to customers, I invest in:
 
 <div align="center">
   <a href="https://www.linkedin.com/in/saihitesh/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://twitter.com/saihitesh98" target="_blank">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter"/>
+  <a href="https://x.com/saihitesh98" target="_blank">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
   </a>
   <a href="https://www.instagram.com/saihitesh_98/" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
@@ -177,7 +177,7 @@ I love chatting about **Security Product Management**, **Cloud Security**, **Zer
 <br/>
 
 <a href="https://www.linkedin.com/in/saihitesh/" target="_blank">
-  <img src="https://img.shields.io/badge/Let's_Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/Let's_Connect_on_LinkedIn-0077B5?style=for-the-badge&logoColor=white" alt="LinkedIn"/>
 </a>
 
 <br/><br/>
