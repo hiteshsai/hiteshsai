@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 204" width="960" height="204" role="img" aria-labelledby="title">
+  <title id="title">Hyderabad, Tokyo, New York and Redmond</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#071310"/>
+      <stop offset="1" stop-color="#123a2a"/>
+    </linearGradient>
+    <path id="minaret" d="M-7 134V66H-9V60H-6V53Q-6 47 0 43Q6 47 6 53V60H9V66H7V134M0 43V37M-7 76H7M-7 99H7M-6 60H6"/>
+    <path id="pine" d="M0 0L-8 18H-4L-13 34H-7L-18 51H18L7 34H13L4 18H8ZM0 51V62"/>
+  </defs>
+  <rect width="960" height="204" rx="16" fill="url(#sky)"/>
+  <circle cx="852" cy="65" r="32" fill="#5fce93"/>
+  <g fill="none" stroke="#5fce93" stroke-linejoin="round" stroke-linecap="round" stroke-width="2">
+    <path opacity=".44" d="M0 112H20V96H40V107H65V91H80M160 107H184V88H201V110H226V96H243V115H252L310 64L346 98M382 104H407V78H430V95H445V74H460V104H488V90H512V60H530V98M636 82H662V98H684V106H706L779 54L800 69L818 63L855 91L896 55L960 108"/>
+    <path d="M30 134H930M92 134V90H148V134M100 134V123Q100 111 120 101Q140 111 140 123V134M92 83H148M99 83V75M109 83V75M120 83V75M131 83V75M141 83V75"/>
+    <use href="#minaret" x="85"/>
+    <use href="#minaret" x="155"/>
+    <path d="M265 134V105H286V134M310 134V93H326V134M395 134V84H413V134M431 134V109H447V134M360 26V49M355 50H365L369 84H374V92H346V84H351L355 50M351 84H369M349 92Q345 115 330 134H344Q360 100 376 134H390Q375 115 371 92M346 105L371 92M374 105L349 92M356 57L368 80H352L364 57"/>
+    <path d="M505 134V98H526V134M532 134V65H556V134M564 134V85H580V134M585 134V64H591V50H597V42H603V50H609V64H615V134M600 42V23M595 73V117M605 73V117M623 134V84L635 68L647 84V134M655 134V104H674V134M540 77V115M548 77V115"/>
+    <path fill="#123a2a" d="M690 134L761 84L778 88L807 62L870 115L904 96L960 124V134Z" stroke="none"/>
+    <path d="M690 134L761 84L778 88L807 62L870 115L904 96L960 124M779 88L793 85L802 92L809 79L821 86L827 79"/>
+    <g fill="#0b2019">
+      <use href="#pine" x="742" y="72"/>
+      <use href="#pine" x="891" y="72"/>
+      <use href="#pine" transform="translate(921 89) scale(.72)"/>
+    </g>
+    <path d="M30 134H930"/>
+    <g fill="#f2f7f1" stroke="#0b2019" stroke-width="4">
+      <circle cx="120" cy="134" r="7"/>
+      <circle cx="360" cy="134" r="7"/>
+      <circle cx="600" cy="134" r="7"/>
+      <circle cx="840" cy="134" r="8" fill="#5fce93"/>
+    </g>
+  </g>
+  <g fill="#f2f7f1" font-family="system-ui, sans-serif" font-size="25" font-weight="500" text-anchor="middle">
+    <text x="120" y="178">Hyderabad</text>
+    <text x="360" y="178">Tokyo</text>
+    <text x="600" y="178">New York</text>
+    <text x="840" y="178">Redmond</text>
+  </g>
+</svg>
